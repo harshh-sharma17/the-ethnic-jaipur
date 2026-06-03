@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - The Ethnic Jaipur</title>
+  <link rel="icon" href="../images/LOGO.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  
+  <style>
+    .contact-hero {
+      background: linear-gradient(135deg, var(--secondary-cream) 0%, var(--primary-beige) 100%);
+      padding: 3rem var(--spacing-lg);
+      text-align: center;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: var(--spacing-lg);
+    }
+
+    .contact-info {
+      background: var(--secondary-cream);
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-item {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--primary-beige);
+    }
+
+    .contact-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-icon {
+      font-size: 2rem;
+      color: var(--champagne);
+      margin-bottom: 1rem;
+    }
+
+    .contact-item h4 {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-item p {
+      color: var(--light-text);
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      background: var(--secondary-cream);
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: var(--dark-text);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.9rem;
+      border: 2px solid var(--primary-beige);
+      border-radius: var(--radius-sm);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--champagne);
+      box-shadow: 0 0 0 3px rgba(212, 175, 115, 0.1);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--champagne) 0%, var(--warm-earth) 100%);
+      color: var(--dark-text);
+      padding: 1rem;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-medium);
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-luxury);
+      letter-spacing: 0.3px;
+    }
+
+    .social-section {
+      background: var(--primary-beige);
+      padding: 3rem var(--spacing-lg);
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .social-icon-link {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--ivory);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: var(--champagne);
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+    }
+
+    .social-icon-link:hover {
+      background: var(--champagne);
+      color: var(--dark-text);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-medium);
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-form {
+        grid-column: 1;
+      }
+
+      .social-icons {
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="logo"><img src="../images/LOGO.png" alt="The Ethnic Jaipur Logo"></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="shop.html" class="nav-link">Shop</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="nav-icon" title="Search">
+          <i class="fas fa-search"></i>
+        </div>
+        <div class="nav-icon" title="Wishlist">
+          <a href="wishlist.html" style="display: flex; align-items: center;">
+            <i class="fas fa-heart"></i>
+          </a>
+        </div>
+        <div class="nav-icon" title="Cart" style="position: relative;">
+          <a href="cart.html" style="display: flex; align-items: center;">
+            <i class="fas fa-shopping-bag"></i>
+          </a>
+          <span class="cart-count">0</span>
+        </div>
+        <div class="nav-icon" title="Account">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== CONTACT HERO ===== -->
+  <section class="contact-hero" style="margin-top: 60px;">
+    <h1>Get in Touch</h1>
+    <p style="font-size: 1.1rem; color: var(--light-text); margin-top: 1rem;">We'd love to hear from you. Send us a message!</p>
+  </section>
+
+  <!-- ===== CONTACT FORM & INFO ===== -->
+  <section class="contact-container">
+    <div class="contact-info fade-in-up">
+      <h2 style="margin-bottom: 2rem;">Contact Information</h2>
+      
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>Address</h4>
+        <p>The Ethnic Jaipur<br>Jaipur, Rajasthan<br>India - 302001</p>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <h4>Email</h4>
+        <p><a href="mailto:eheethnicjaipur@gmail.com" style="color: var(--champagne);">eheethnicjaipur@gmail.com</a></p>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <h4>Phone</h4>
+        <p>+91 9352525775</p>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <h4>WhatsApp</h4>
+        <p><a href="https://wa.me/919352525775" style="color: var(--champagne);">+91 9352525775</a><br>Quick responses guaranteed!</p>
+      </div>
+    </div>
+
+    <div class="contact-form fade-in-up" style="animation-delay: 0.2s;">
+      <h2 style="margin-bottom: 1.5rem;">Send us a Message</h2>
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="your@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91">
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required placeholder="How can we help?">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="Tell us more..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL SECTION ===== -->
+  <section class="social-section">
+    <div class="container">
+      <h2>Follow Us On Social Media</h2>
+      <p style="color: var(--light-text); margin-top: 0.5rem;">Stay updated with latest collections and styling tips</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/theethnicjaipur/" class="social-icon-link" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" class="social-icon-link" target="_blank">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://pinterest.com" class="social-icon-link" target="_blank">
+          <i class="fab fa-pinterest"></i>
+        </a>
+        <a href="https://twitter.com" class="social-icon-link" target="_blank">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://wa.me/919352525775" class="social-icon-link" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>About Us</h4>
+        <p>The Ethnic Jaipur brings premium Indian ethnic wear to modern women.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="categories.html">Categories</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="policy.html">Shipping</a></li>
+          <li><a href="policy.html">Returns</a></li>
+          <li><a href="policy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: eheethnicjaipur@gmail.com</p>
+        <p>WhatsApp: <a href="https://wa.me/919352525775">+91 9352525775</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 The Ethnic Jaipur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <div class="whatsapp-btn" onclick="window.open('https://wa.me/919352525775', '_blank')">
+    <i class="fab fa-whatsapp"></i>
+  </div>
+
+  <script src="../js/script.js"></script>
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      const form = document.getElementById('contactForm');
+      const name = form.name.value;
+      const email = form.email.value;
+      const message = form.message.value;
+
+      showNotification(`Thank you ${name}! We'll get back to you soon at ${email}`);
+      form.reset();
+    }
+  </script>
+</body>
+</html>
